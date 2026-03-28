@@ -1,0 +1,287 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #eeeee4;
+    line-height: 1.6;
+    background-image: url("images/black-abstract-3840x2160-11008.jpg");
+}
+
+.intro-body {
+    background-color: #ffffff; 
+
+}
+
+
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    color: black;
+}
+
+
+.art-item {
+    width: 300px;        /* box width */
+    height: 200px;       /* box height */
+    overflow: hidden;    /* hides overflow */
+    position: relative;
+}
+
+.art-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* keeps aspect ratio, fills box */
+}
+
+.back-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    color: #888;
+}
+
+nav {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+.landing-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 70px); 
+    padding: 20px;
+
+
+}
+
+.intro-content {
+    text-align: center;
+    max-width: 600px;
+}
+
+.intro-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    letter-spacing: 2px;
+}
+
+.intro-content h2 {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+}
+
+.intro-content p {
+    font-size: 1.1rem;
+     color: #eeeee4;
+    margin-bottom: 2.5rem;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #333;
+    color: #fff;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:hover {
+    background-color: #000;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.btn-secondary {
+   display: inline-block;
+    background-color: #333;
+    color: #fff;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+}
+
+.btn-secondary:hover {
+    background-color: #000;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+
+}
+
+.contact-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+    color: black; 
+}
+
+.contact-card h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.contact-card p {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.contact-info {
+    margin-bottom: 30px;
+    font-size: 1.2rem;
+}
+
+.email-link {
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.email-link:hover {
+    border-color: #000;
+}
+
+.btn-twitter {
+    display: inline-block;
+    background-color: #000;
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.btn-twitter:hover {
+    background-color: #333;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+input[type="radio"] {
+    display: none; 
+}
+
+/* Stil butoane an din meniu */
+.filter-btn {
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    background: transparent;
+    display: inline-block;
+}
+
+.filter-btn:hover {
+    background: #e0e0e0;
+}
+
+
+#all:checked ~ header label[for="all"],
+#y2020:checked ~ header label[for="y2020"],
+#y2021:checked ~ header label[for="y2021"],
+#y2022:checked ~ header label[for="y2022"],
+#y2023:checked ~ header label[for="y2023"],
+#y2024:checked ~ header label[for="y2024"],
+#y2025:checked ~ header label[for="y2025"],
+#y2026:checked ~ header label[for="y2026"] {
+    background: #333;
+    color: #fff;
+}
+
+
+.art-item {
+    display: none;
+}
+
+/* Arătăm imaginile în funcție de input-ul bifat */
+#all:checked ~ main .gallery .art-item { display: block; }
+#y2020:checked ~ main .gallery .y2020 { display: block; }
+#y2021:checked ~ main .gallery .y2021 { display: block; }
+#y2022:checked ~ main .gallery .y2022 { display: block; }
+#y2023:checked ~ main .gallery .y2023 { display: block; }
+#y2024:checked ~ main .gallery .y2024 { display: block; }
+#y2025:checked ~ main .gallery .y2025 { display: block; }
+#y2026:checked ~ main .gallery .y2026 { display: block; }
+
+.portfolio-main {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 20px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.art-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    animation: fadeIn 0.4s ease-in-out; 
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.art-item:hover {
+    transform: translateY(-5px);
+}
+
